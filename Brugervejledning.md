@@ -39,3 +39,9 @@
 
 #### Opret metadata til eksisterende tabel i postgis
 
+1. Gå ind under Plugins -> Metadata-DM-Linker -> Indtast eller redigér metadata
+
+![alt text](https://cloud.githubusercontent.com/assets/27948551/25333385/427a8efe-28ea-11e7-9ce6-6c5b8ac6bf1d.jpg)
+2. Redigér metadata i felterne og gem.
+
+![alt text](https://cloud.githubusercontent.com/assets/27948551/25333384/427a8b02-28ea-11e7-9b55-e16aa9c6c0d8.png)

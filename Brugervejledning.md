@@ -1,6 +1,6 @@
 
 ### Installation af plugin:
-#### Den første gang du bruger pluginet
+#### Første gang du bruger pluginet
 1. Åbn indstillinger 
 
 ![alt text](https://cloud.githubusercontent.com/assets/27948551/25333390/428ed314-28ea-11e7-8607-9a81c1dfeea7.jpg "Indstillingsdialogen")
